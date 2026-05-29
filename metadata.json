@@ -1,0 +1,6 @@
+{
+  "name": "Analyst Job Hunter",
+  "description": "Automated Fresher Analyst Job Hunter & ATS Optimizer App. Scan jobs, optimize resumes and cover letters for ATS compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
